@@ -1,0 +1,11 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Application data
+**/data/
+**/*_data/
+
+# Logs
+*.log
