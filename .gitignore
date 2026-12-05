@@ -9,3 +9,8 @@
 
 # Logs
 *.log
+
+# Certs
+nginx/certs/
+*.crt
+*.key
